@@ -1,0 +1,87 @@
+name: Баг
+description: Щось працює не так, як має
+title: "[Баг] "
+labels: ["баг"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Версія білда
+      description: Є в назві архіву з грою.
+      placeholder: "0.1.16"
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Платформа
+      options:
+        - Windows
+        - macOS
+        - Linux
+        - Steam Deck
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Режим
+      options:
+        - Соло
+        - Кооп, я хост
+        - Кооп, я приєднався
+        - Меню (поза грою)
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Де це сталося
+      description: Планета, місія, клас, екран меню.
+      placeholder: "Мірмекс, знищення гнізд, технік"
+  - type: textarea
+    id: what
+    attributes:
+      label: Що сталося
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Як повторити
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Що мало статися
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: Як часто
+      options:
+        - Щоразу
+        - Іноді
+        - Було один раз
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Наскільки заважає
+      options:
+        - Гра падає або зависає
+        - Не можна пройти далі
+        - Заважає, але грати можна
+        - Дрібниця
+    validations:
+      required: true
+  - type: textarea
+    id: files
+    attributes:
+      label: Скриншоти, відео, журнал
+      description: Перетягніть файли сюди. Де лежить Player.log, написано в README.

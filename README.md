@@ -6,6 +6,7 @@
 - **Повідомити про баг:** [нова заявка](https://github.com/asenyk/bohica/issues/new?template=bug.yml)
 - **Запропонувати ідею або задачу:** [нова заявка](https://github.com/asenyk/bohica/issues/new?template=task.yml)
 - **Усі заявки:** [Issues](https://github.com/asenyk/bohica/issues)
+- **Дошка (що в роботі):** [BOHICA](https://github.com/users/asenyk/projects/1)
 
 Тут лежать лише вікі (`docs/`) і трекер. Коду гри в цьому репозиторії немає.
 

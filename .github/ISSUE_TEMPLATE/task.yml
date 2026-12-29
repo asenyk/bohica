@@ -1,40 +1,16 @@
 name: Задача або пропозиція
 description: Ідея, покращення або робота, яку треба зробити
-title: "[Задача] "
 labels: ["задача"]
 body:
-  - type: dropdown
-    id: area
-    attributes:
-      label: Напрям
-      options:
-        - Ігролад
-        - Баланс
-        - Кооп і мережа
-        - Інтерфейс
-        - Графіка й анімація
-        - Звук і музика
-        - Керування
-        - Вікі
-        - Інше
-    validations:
-      required: true
   - type: textarea
     id: what
     attributes:
-      label: Що зробити
+      label: Опис
+      placeholder: Що зробити або покращити
     validations:
       required: true
-  - type: textarea
-    id: why
-    attributes:
-      label: Навіщо
-      description: Яку проблему це розв'язує або що покращує.
-  - type: textarea
-    id: done
-    attributes:
-      label: Як зрозуміти, що готово
-  - type: textarea
+  - type: upload
     id: files
     attributes:
-      label: Приклади, скриншоти, посилання
+      label: Файли
+      description: Скриншот, відео або приклад, якщо є.
